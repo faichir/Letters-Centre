@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Palette taken from the supplied flag: navy #000080 and white. */
+@theme {
+  --color-navy-950: #00003a;
+  --color-navy-900: #00005c;
+  --color-navy-700: #000080;
+  --color-navy-600: #2323a8;
+  --color-navy-200: #c9ccee;
+  --color-navy-100: #e1e3f6;
+  --color-navy-50: #f0f1fb;
+  --color-page: #f5f6fc;
+  /* amber is kept only for warnings (outdated letters, missing PDFs) */
+  --color-gold-600: #8a5d00;
+  --color-gold-100: #fcefcf;
+}
+
+body {
+  @apply bg-page text-slate-800 antialiased;
+  font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* The navy / white stripes of the flag, used as a thin accent bar. */
+.stripe-bar {
+  background: repeating-linear-gradient(90deg, #000080 0 24px, #ffffff 24px 48px);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #000080;
+  box-shadow: 0 0 0 3px #e1e3f6;
+}
+input[type="checkbox"] {
+  accent-color: #000080;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #000080;
+  outline-offset: 2px;
+}
